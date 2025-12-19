@@ -1,0 +1,5 @@
+[2025-12-19 20:42:28.012] [SYSTEM] Logger initialisé
+[2025-12-19 20:42:28.015] [INFO] Début du traitement
+[2025-12-19 20:42:28.016] [DB] Données récupérées
+[2025-12-19 20:42:28.017] [CACHE] Cache mis à jour
+[2025-12-19 20:42:28.018] [ERROR] Fermeture avec erreur: RuntimeError - Simulation: panne réseau soudaine
